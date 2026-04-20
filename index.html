@@ -1,47 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Happy Birthday Thangameyyy🤎</title>
-  <link rel="stylesheet" href="style.css">
+  <title>For You ❤️</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: Poppins;
+      color: white;
+      text-align: center;
+    }
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    .box {
+      background: rgba(255,255,255,0.2);
+      padding: 30px;
+      border-radius: 20px;
+    }
 
+    input {
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      margin-top: 10px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: white;
+      color: #ff4b7d;
+      cursor: pointer;
+    }
+  </style>
 </head>
 
 <body>
 
-<div class="hero">
-  <h1>Happy Birthday 🤎</h1>
-  <h2>My Love</h2>
-  <button onclick="showMessage()">Click for Surprise 🎁</button>
+<div class="box">
+  <h2>Only for You ❤️</h2>
+  <p>Enter our special word</p>
+
+  <input type="password" id="pass">
+  <br>
+  <button onclick="check()">Enter</button>
+
+  <p id="error"></p>
 </div>
 
-<div class="message" id="message">
-  <p>
-    From the day I met you, everything changed 🤎  
-    You are the best thing in my life.  
-    I’m so lucky to have you.  
-  </p>
-</div>
+<script>
+function check() {
+  let p = document.getElementById("pass").value;
 
-<!--  PHOTO GALLERY -->
-<div class="gallery">
-  <h2>Our Memories 📸</h2>
-  <img src="photo 1.jpeg">
-  <img src="photo 2 .jpeg">
-  <img src="photo 3.jpeg">
-  <img src="photo 4.jpeg">
-</div>
-
-<script src="script.js"></script>
-
-<audio id="bgMusic" loop>
-  <source src="music.mp3" type="audio/mpeg">
-</audio>
-
-<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  if (p === "1811") {
+    window.location.href = "home.html";
+  } else {
+    document.getElementById("error").innerText = "Wrong password 😢";
+  }
+}
+</script>
 
 </body>
 </html>
